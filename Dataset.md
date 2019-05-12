@@ -11,4 +11,5 @@ Dataset Google Playstore diambil dari laman [www.kaggle.com](www.kaggle.com) den
 10) Genres: Genre dari aplikasi,
 11) Last Updated : Tanggal aplikasi terakhir di update,
 12) Current Ver : Versi terakhir dari aplikasi,
-13) Android Ver : Batas versi android minimum yang dapat menggunakan aplikasi.
+13) Android Ver : Batas versi android minimum yang dapat menggunakan aplikasi,
+14) General Category: Variabel tambahan yang menggeneralisasi kategori aplikasi yang ada.
