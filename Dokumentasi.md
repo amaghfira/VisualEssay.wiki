@@ -1,6 +1,6 @@
 ***
 
-Website visual essay terdiri dari halaman landing page dan halaman cerita. Terdapat 1 cerita yaitu Visual Essay tentang Google Play Store. Halaman website diakses melalui localhost. 
+Website visual essay terdiri dari halaman landing page dan halaman cerita. Halaman cerita berisi visual essay. Halaman website diakses melalui localhost. 
 
 Jika menggunakan xampp, clone atau download source code kemudian letakkan di folder VisualEssay di htdocs. Selanjutnya dapat mengikuti langkah-langkah berikut ini: 
 
